@@ -1,0 +1,32 @@
+{
+  "name": "ksense-healthcare-risk",
+  "version": "1.0.0",
+  "description": "Fetches patients from the DemoMed Healthcare API, scores clinical risk, and produces alert lists.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "analyze": "tsx src/cli.ts analyze",
+    "submit": "tsx src/cli.ts submit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.0.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.77.0",
+    "vitest": "^3.2.0"
+  }
+}
